@@ -19,3 +19,5 @@ Created an Excel-based Custody Reconciliation project involving data cleaning, a
 7. Break Investigation: Investigate mismatches and identify possible reasons, such as pending settlements, missing transactions, or corporate actions.
 8. Dashboard Creation: Use Excel formulas, tables, and charts to present matched records, outstanding breaks, and reconciliation match rates.
 9. Reporting: Prepare a summary of findings and highlight outstanding breaks requiring further investigation.
+# Conclusion
+The project helped me understand the end-to-end custody reconciliation process, from data cleaning and matching to break identification and investigation. The Excel dashboard provided a clear view of discrepancies, matched records, and outstanding exceptions, making the analysis easier and more effective.
