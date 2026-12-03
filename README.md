@@ -1,7 +1,7 @@
 # Custody-Reconciliation-Break-Analysis
 Created an Excel-based Custody Reconciliation project involving data cleaning, analysis, dashboard creation, break identification, and investigation of discrepancies between internal and custodian records.
 ## Dataset Used
-- <a href-"https://github.com/SanchitaGajbhiye/Custody-Reconciliation-Break-Analysis/blob/master/Custody_Reconciliation_study.xlsx">Dataset View</a>
+<a href-"https://github.com/SanchitaGajbhiye/Custody-Reconciliation-Break-Analysis/blob/master/Custody_Reconciliation_study.xlsx">Dataset View</a>
 # Includes:
 - Dashboard with KPIs and charts
 - Cash reconciliation data
@@ -19,7 +19,7 @@ Created an Excel-based Custody Reconciliation project involving data cleaning, a
 7. Break Investigation: Investigate mismatches and identify possible reasons, such as pending settlements, missing transactions, or corporate actions.
 8. Dashboard Creation: Use Excel formulas, tables, and charts to present matched records, outstanding breaks, and reconciliation match rates.
 9. Reporting: Prepare a summary of findings and highlight outstanding breaks requiring further investigation.
-10. - Insights <a href-"https://github.com/SanchitaGajbhiye/Custody-Reconciliation-Break-Analysis/blob/master/insights.png">Insights</a>
+- Insights <a href-"https://github.com/SanchitaGajbhiye/Custody-Reconciliation-Break-Analysis/blob/master/insights.png">Insights</a>
 <img width="1757" height="641" alt="insights" src="https://github.com/user-attachments/assets/fef20e3a-e9a7-451f-a0c9-dee91d6d8feb" />
 
 # Conclusion
